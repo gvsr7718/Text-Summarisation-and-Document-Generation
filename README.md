@@ -1,4 +1,4 @@
-# DocumentGeneration
+# Document Generation
 <h2>Team Details</h2>
 <b>Team Number: </b><p>24AACR10</p>
 <b>Senior Mentor:</b><p> Abhiram Dodda</p>
